@@ -9,9 +9,7 @@ an output or approve an action.
 - **Day job:** AI product marketing at Microsoft across AI models, agentic
   experiences, go-to-market strategy, and Copilot growth.
 - **In the field:** I've independently led AI workshops for physicians, lawyers,
-  and other knowledge workers, as well as for small businesses and schools. I
-  want people to leave with one thing they can try the next day on a task they
-  know well and a way to judge the result for themselves.
+  and other knowledge workers, as well as for small businesses and schools. 
 
 ## Selected work
 
