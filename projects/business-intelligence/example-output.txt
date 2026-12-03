@@ -1,0 +1,11 @@
+SYNTHETIC BUSINESS DATA | 2026-10-31 | Provisional
+Ledger coverage ends 2026-10-29. Pending activity exists (net $1,800.00).
+Posted spend $15,300.00 | Budget $17,000.00 | Variance -$1,700.00
+Pending net $1,800.00 | Transfers excluded 1
+Category | Posted | Budget | Variance
+Cloud | $5,400.00 | $5,000.00 | $400.00
+Support | $8,700.00 | $9,000.00 | -$300.00
+Tools | $1,200.00 | $3,000.00 | -$1,800.00
+Decision status: Proposed
+Finance lead by 2026-11-03: Recheck the tooling renewal and refresh the ledger before closing the period.
+Evidence to check: Posted renewal and ledger coverage through the period end.

@@ -1,0 +1,12 @@
+SYNTHETIC OUTREACH | Local preview
+Harbor Movement Clinic | draft for human review | https://harbor-movement.example/services
+To: office@harbor-movement.example
+Subject: Introduction to Harbor Movement Clinic
+
+Hello, I noticed your practice highlights return-to-work physical therapy. Would you be open to a short introductory conversation about how our teams coordinate professional referrals?
+
+Sample firm | Fictional mailing address
+If you prefer to hear nothing further, please let us know.
+Harbor Movement Clinic (duplicate) | duplicate | https://harbor-movement.example/contact
+Orchard Physical Therapy | suppressed | https://orchard-therapy.example/contact
+Juniper Rehabilitation | research | https://juniper-rehab.example/services

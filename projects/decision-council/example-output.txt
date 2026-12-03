@@ -1,0 +1,19 @@
+SYNTHETIC COUNCIL | Scripted perspectives and critique
+Decision: Should a support organization sign a three-year automation contract or run a limited pilot?
+Review depth indicated: Executive
+Escalation reasons: binding commitment, decision-critical evidence gap
+Advisory perspectives
+- Contrarian: Test how contract exit costs change the downside.
+- First principles: Evaluate resolution quality and review time before expanding scope.
+- Expansionist: A pilot can produce reusable evaluation data for other queues.
+- Outsider: Compare the proposed workflow with better routing rules and templates.
+- Executor: Assign one owner and use a small, reversible queue.
+Evidence ledger
+- verified in fixture: The proposed term is three years. (Fictional term-sheet summary)
+- unverified: The vendor permits export and deletion of pilot records. (No contract clause supplied in this fictional scenario)
+- assumption: The pilot could reduce manual triage time. (Measure it against the current routing workflow)
+Strongest dissent: A pilot costs staff time and may distract from simpler routing improvements.
+Open gate: The vendor permits export and deletion of pilot records.
+Readiness: Further investigation required
+Suggested next action: Ask the contract owner to verify data export and deletion terms before approving a pilot.
+Decision authority: Human owner. No decision has been recorded.

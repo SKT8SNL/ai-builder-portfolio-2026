@@ -1,0 +1,12 @@
+{
+  "retrieved_context": "Operations playbook requires a human to promote staged entries.",
+  "capture": {
+    "topic": "Support pilot decision criteria",
+    "title": "Operations | Support pilot decision criteria",
+    "source": "Assistant A",
+    "area": "Operations",
+    "destination": "Decisions",
+    "status": "Proposed",
+    "summary": "Measure routing accuracy and review effort in a single queue. Results will inform whether to expand the pilot."
+  }
+}

@@ -1,0 +1,5 @@
+SYNTHETIC KNOWLEDGE WORKFLOW | Operations playbook requires a human to promote staged entries.
+Inbox: saved and verified
+Operations | Support pilot decision criteria | Proposed | Decisions
+Provenance: Assistant A
+Measure routing accuracy and review effort in a single queue. Results will inform whether to expand the pilot.

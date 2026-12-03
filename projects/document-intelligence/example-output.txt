@@ -1,0 +1,5 @@
+SYNTHETIC TRANSCRIPT | Fixture labels | Human review required
+Selected span: 10s to 45s
+- Let’s turn to the onboarding pilot.
+- We will try a new checklist with one team.
+- We’ll review completion and common questions at the next meeting.

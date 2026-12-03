@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Harbor Movement Clinic",
+    "service": "return-to-work physical therapy",
+    "evidence": "https://harbor-movement.example/services",
+    "email": "office@harbor-movement.example",
+    "verified_contact": true,
+    "fit": true,
+    "opted_out": false
+  },
+  {
+    "name": "Harbor Movement Clinic (duplicate)",
+    "service": "physical therapy",
+    "evidence": "https://harbor-movement.example/contact",
+    "email": "office@harbor-movement.example",
+    "verified_contact": true,
+    "fit": true,
+    "opted_out": false
+  },
+  {
+    "name": "Orchard Physical Therapy",
+    "service": "sports rehabilitation",
+    "evidence": "https://orchard-therapy.example/contact",
+    "email": "office@orchard-therapy.example",
+    "verified_contact": true,
+    "fit": true,
+    "opted_out": true
+  },
+  {
+    "name": "Juniper Rehabilitation",
+    "service": "physical therapy",
+    "evidence": "https://juniper-rehab.example/services",
+    "email": "",
+    "verified_contact": false,
+    "fit": true,
+    "opted_out": false
+  }
+]

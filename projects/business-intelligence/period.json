@@ -1,0 +1,20 @@
+{
+  "as_of": "2026-10-31",
+  "ledger_through": "2026-10-29",
+  "operating_budget_cents": {"Cloud": 500000, "Support": 900000, "Tools": 300000},
+  "entries": [
+    {"id": "t1", "date": "2026-10-12", "kind": "expense", "status": "posted", "category": "Cloud", "cents": 560000},
+    {"id": "t2", "date": "2026-10-18", "kind": "refund", "status": "posted", "category": "Cloud", "cents": 20000},
+    {"id": "t3", "date": "2026-10-19", "kind": "expense", "status": "posted", "category": "Support", "cents": 870000},
+    {"id": "t4", "date": "2026-10-21", "kind": "expense", "status": "posted", "category": "Tools", "cents": 120000},
+    {"id": "t5", "date": "2026-10-24", "kind": "transfer", "status": "posted", "category": "Tools", "cents": 100000},
+    {"id": "t6", "date": "2026-10-29", "kind": "expense", "status": "pending", "category": "Tools", "cents": 180000}
+  ],
+  "decision": {
+    "action": "Recheck the tooling renewal and refresh the ledger before closing the period.",
+    "owner": "Finance lead",
+    "due": "2026-11-03",
+    "state": "Proposed",
+    "evidence": "Posted renewal and ledger coverage through the period end."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "threshold": 0.8,
+  "chunks": [
+    {"start": 0, "end": 10, "label": "event", "confidence": 0.98},
+    {"start": 10, "end": 18, "label": "uncertain", "confidence": 0.58},
+    {"start": 16, "end": 31, "label": "presentation", "confidence": 0.94},
+    {"start": 29, "end": 45, "label": "presentation", "confidence": 0.91},
+    {"start": 45, "end": 52, "label": "event", "confidence": 0.98}
+  ],
+  "segments": [
+    {"id": "s1", "start": 0, "text": "Please find your seats."},
+    {"id": "s2", "start": 11, "text": "Let’s turn to the onboarding pilot."},
+    {"id": "s3", "start": 17, "text": "We will try a new checklist with one team."},
+    {"id": "s4", "start": 30, "text": "We’ll review completion and common questions at the next meeting."},
+    {"id": "s5", "start": 45, "text": "The next session starts after the break."}
+  ]
+}

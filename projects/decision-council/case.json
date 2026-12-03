@@ -1,0 +1,36 @@
+{
+  "decision": "Should a support organization sign a three-year automation contract or run a limited pilot?",
+  "escalation": {
+    "binding commitment": true,
+    "decision-critical evidence gap": true
+  },
+  "advisors": {
+    "Contrarian": "Test how contract exit costs change the downside.",
+    "First principles": "Evaluate resolution quality and review time before expanding scope.",
+    "Expansionist": "A pilot can produce reusable evaluation data for other queues.",
+    "Outsider": "Compare the proposed workflow with better routing rules and templates.",
+    "Executor": "Assign one owner and use a small, reversible queue."
+  },
+  "evidence": [
+    {
+      "claim": "The proposed term is three years.",
+      "status": "verified in fixture",
+      "basis": "Fictional term-sheet summary",
+      "decisive": false
+    },
+    {
+      "claim": "The vendor permits export and deletion of pilot records.",
+      "status": "unverified",
+      "basis": "No contract clause supplied in this fictional scenario",
+      "decisive": true
+    },
+    {
+      "claim": "The pilot could reduce manual triage time.",
+      "status": "assumption",
+      "basis": "Measure it against the current routing workflow",
+      "decisive": false
+    }
+  ],
+  "dissent": "A pilot costs staff time and may distract from simpler routing improvements.",
+  "next_action": "Ask the contract owner to verify data export and deletion terms before approving a pilot."
+}
